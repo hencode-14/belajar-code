@@ -1,0 +1,71 @@
+.judul {
+    color: rgb(84, 79, 79);
+    text-align: center;
+    width: fit-content ;
+    font-size: 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+.posisi-judul {
+    display: flex;
+    justify-content: center;
+    height: 80px;
+}
+body {
+    background-color: lightgray;
+}
+.daftar-menu {
+    display:flex;
+    gap: 20px;
+}
+.nama-menu {
+    line-height: 3px;
+    background-color: aliceblue;
+    padding: 5px;
+    width: fit-content;
+    border-radius: 10px;
+    justify-content: center;
+    color: rgb(84, 79, 79) ;
+}
+.gambar-menu img {
+    border-radius: 10px;
+}
+.posisi-nama {
+    display: flex;
+    justify-content: space-between;
+}
+.posisi-pilihan {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    justify-content: right;
+}
+.keranjang {
+    background-color: aliceblue;
+    width: fit-content;
+    font-size: 50px;
+    border-radius: 20px;
+    
+}
+.posisi-keranjang {
+    margin: 10px;
+    display: flex;
+    justify-content: flex-end;
+}
+.isi-keranjang {
+    background-color: aliceblue;
+    width: 100%;
+    padding: 30px;
+    border-radius: 5px;
+    display: none;
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    height: 50vh;
+}
+.tutup-kekranjang {
+    position: absolute;
+    z-index: 10px;
+}
