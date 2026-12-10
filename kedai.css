@@ -68,12 +68,16 @@ body {
     padding: 30px;
     border-radius: 5px;
     display: none;
-    position: fixed;
+    position: fixed;;
     bottom: 0px;
     left: 0px;
     height: 50vh;
 }
 .tutup-kekranjang {
-    position: right;
+    position: absolute;
+    display:block;
     z-index: 10px;
+    margin-left: auto;
+    top:20px;
+    right: 20px;
 }

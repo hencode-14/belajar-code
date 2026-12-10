@@ -52,17 +52,9 @@ keranjang.addEventListener("click", function () {
     console.log(pesanan);
     console.log(totalSemua);
 
-    //const isikeranjang = document.querySelector(".isi-keranjang");
-
     isikeranjang.style.display = "block";
 
     isikeranjang.innerHTML = `<button class="tutup-keranjang">X</button>`;
-
-    const tutupkeranjang = document.querySelector(".tutup-keranjang");
-    
-tutupkeranjang.addEventListener("click", function () {
-    isikeranjang.style.display = "none";
-});
 
     isikeranjang.innerHTML += `<strong>Total semua pesanan</strong>`
     pesanan.forEach(function (item) {
@@ -72,10 +64,9 @@ tutupkeranjang.addEventListener("click", function () {
     <hr>
     <p>total = Rp${totalSemua}</p>
     `;
+
+    const tutupkeranjang = document.querySelector(".tutup-keranjang");
+
+    tutupkeranjang.addEventListener("click", function () { isikeranjang.style.display = "none";
 });
-
-//const tutupkeranjang = document.querySelector(".tutup-keranjang");
-
-//tutupkeranjang.addEventListener("click", function () {
-   // isikeranjang.style.display = "none";
-//});
+});
