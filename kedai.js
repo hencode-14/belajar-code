@@ -65,8 +65,25 @@ keranjang.addEventListener("click", function () {
     <p>total = Rp${totalSemua}</p>
     `;
 
+    isikeranjang.innerHTML += `<button class="pesan-wa">pesan via whatsapp</button>`;
+
+    const tombolPesan = isikeranjang.querySelector(".pesan-wa");
+
+    tombolPesan.addEventListener("click", function () {
+        const nomorWA = "+6282329304517";
+        let pesan = "Halo, saya ingin memesan:\n";
+        pesanan.forEach(function (item) {
+            pesan += `${item.nama} x ${item.jumlah} = Rp${item.total}\n`;
+        });
+        pesan += `Total = Rp${totalSemua}`;
+        const urlWA = `https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`;
+        window.open(urlWA, "_blank");
+    });
+
+
     const tutupkeranjang = document.querySelector(".tutup-keranjang");
 
-    tutupkeranjang.addEventListener("click", function () { isikeranjang.style.display = "none";
-});
+    tutupkeranjang.addEventListener("click", function () {
+        isikeranjang.style.display = "none";
+    });
 });
