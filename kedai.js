@@ -56,10 +56,10 @@ keranjang.addEventListener("click", function () {
 
     isikeranjang.style.display = "block";
 
-    isikeranjang.innerHTML = '`<button class="tutup-keranjang>X</button>`';
+    isikeranjang.innerHTML = `<button class="tutup-keranjang">X</button>`;
 
     const tutupkeranjang = document.querySelector(".tutup-keranjang");
-
+    
 tutupkeranjang.addEventListener("click", function () {
     isikeranjang.style.display = "none";
 });
