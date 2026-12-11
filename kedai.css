@@ -77,7 +77,5 @@ body {
     position: absolute;
     display:block;
     z-index: 10px;
-    margin-left: auto;
-    top:20px;
     right: 20px;
 }
