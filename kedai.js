@@ -57,6 +57,18 @@ keranjang.addEventListener("click", function () {
     isikeranjang.innerHTML = `<button class="tutup-keranjang">X</button>`;
 
     isikeranjang.innerHTML += `<strong>Total semua pesanan</strong>`
+
+    if (pesanan.length === 0) {
+        isikeranjang.innerHTML += `<p>keranjang kososng</p>`;
+    } else {
+        pesanan.forEach(function (item) {
+        isikeranjang.innerHTML += `<p>${item.nama} x ${item.jumlah} = Rp${item.total}</p>`;
+    });
+    isikeranjang.innerHTML += `
+    <hr>
+    <p>total = Rp${totalSemua}</p>
+    `;
+    }
     pesanan.forEach(function (item) {
         isikeranjang.innerHTML += `<p>${item.nama} x ${item.jumlah} = Rp${item.total}</p>`;
     });
